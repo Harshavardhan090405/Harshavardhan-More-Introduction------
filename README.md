@@ -50,20 +50,27 @@ I enjoy exploring different programming languages and technologies to discover w
 
 ---
 
-## 🚀 Projects
+## 🚀 Projects & Research
 
-### 🩺 DiabetesSense AI
-Machine Learning-based Type-2 Diabetes Risk Prediction System using NHANES lifestyle data.
+### 🦅 Ornithopter for Surveillance
+Published review paper based on biomimicry-inspired aerial surveillance systems using ornithopter technology. The project explores stealth surveillance, ESP32 CAM integration, wireless communication, and UAV-based reconnaissance systems.
 
 ### 🎯 FaceAttend AI
 AI-powered Automated Biometric Attendance System using Computer Vision and Face Recognition.
 
 ---
 
+## 📚 Published Paper
+
+**Ornithopter for Surveillance**  
+Published in *International Journal of Scientific Research in Engineering and Management (IJSREM), March 2024.*
+
+---
+
 ## 📫 Connect With Me
 
 - 💼 LinkedIn: [Your LinkedIn Profile](https://linkedin.com/)
-- 📧 Email: harshmore6984@gmail.com
+- 📧 Email: harshmore6984@gmal.com
 - 🌐 Portfolio: Coming Soon
 
 ---
