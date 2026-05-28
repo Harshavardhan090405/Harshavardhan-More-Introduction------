@@ -63,7 +63,7 @@ AI-powered Automated Biometric Attendance System using Computer Vision and Face 
 ## 📫 Connect With Me
 
 - 💼 LinkedIn: [Your LinkedIn Profile](https://linkedin.com/)
-- 📧 Email: yourmail@example.com
+- 📧 Email: harshmore6984@gmail.com
 - 🌐 Portfolio: Coming Soon
 
 ---
